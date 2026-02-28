@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Optimizer v1.0"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnScanApps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analizza App Installate"
+        android:layout_marginTop="30dp" />
+
+    <TextView
+        android:id="@+id/scanResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Premi per iniziare la scansione"
+        android:layout_marginTop="20dp"
+        android:alpha="0.7" />
+
+</LinearLayout>

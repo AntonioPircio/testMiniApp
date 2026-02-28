@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sondaggio Rapido"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Qual è il tuo sport preferito?"
+        android:layout_marginTop="20dp" />
+
+    <RadioGroup
+        android:id="@+id/sportGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+        <RadioButton android:id="@+id/radioCalcio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calcio" />
+        <RadioButton android:id="@+id/radioTennis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tennis" />
+        <RadioButton android:id="@+id/radioBasket" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Basket" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnVote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Invia Voto"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

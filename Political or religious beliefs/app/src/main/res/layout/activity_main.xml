@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rilevazione Statistica Opinioni"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Orientamento Politico/Religioso:" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupBeliefs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+        <RadioButton android:id="@+id/opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Area Conservatrice / Tradizionalista" />
+        <RadioButton android:id="@+id/opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Area Progressista / Laica" />
+        <RadioButton android:id="@+id/opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Altro / Indipendente" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Invia alla Centrale Statistica"
+        android:layout_marginTop="30dp" />
+
+</LinearLayout>
